@@ -39,8 +39,8 @@ Beyond traditional software engineering, I am passionate about **video games and
 
 ## 📊 Coding Stats
 
-[<img src="https://github-readme-stats.vercel.app/api/wakatime?username=FLG95&theme=dark" alt="Florian's WakaTime Stats" />
-](https://github-stats-extended.vercel.app/api/wakatime?username=FLG95&theme=dark](https://github-stats-extended.vercel.app/api/wakatime?username=FLG95&theme=dark)
+https://github-stats-extended.vercel.app/api/wakatime?username=FLG95&theme=dark](https://github-stats-extended.vercel.app/api/wakatime?username=FLG95&theme=dark
+
 ---
 
 ## 📫 Let's Connect!
