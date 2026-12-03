@@ -16,8 +16,8 @@ I am a **Software Engineering student** passionate about building practical tool
 
 Here are some of the main languages and frameworks I work with:
 
-- **Languages:** Java, Python
-- **Frameworks & Web:** Spring Boot
+- **Languages:** Java, Python, C, C++, C#
+- **Frameworks & Web:** Spring Boot, Html, Php, JavaScript
 - **Game Engines:** Unity, Unreal Engine
 - **Other:** Git, Docker, REST APIs, Software Architecture
 
