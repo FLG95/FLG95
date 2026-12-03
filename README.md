@@ -25,10 +25,9 @@ Here are some of the main languages and frameworks I work with:
 
 ## 🌱 Currently Learning & Exploring
 
+- **AI Technologies:** Currently studying artificial intelligence concepts and tools through my school curriculum.
 - Deepening my knowledge of **Spring Boot** and microservices.
-- Writing cleaner, more maintainable code and applying software engineering best practices.
-- Building new open-source projects and developer tools.
-
+- **Software Craftsmanship:** Writing cleaner, more maintainable code and applying software engineering best practices through **testing** and **design patterns**.
 ---
 
 ## 🎮 A Bit About Me
